@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0%;
+            background-image: url("https://static.vecteezy.com/system/resources/thumbnails/049/855/347/small/nature-background-high-resolution-wallpaper-for-a-serene-and-stunning-view-photo.jpg");
+            background-size: cover;
+        }
+
+        .parent-container {
+            margin: auto;
+            width: 35%;
+            border: 1px solid white;
+            margin-top: 5%;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .parent-container h2 {
+            font-size: 2rem;
+            text-align: center;
+            color: black;
+            font-family: sans-serif;
+        }
+
+
+        .form-field {
+            margin-bottom: 20px;
+        }
+
+        .form-field input {
+            padding: 15px;
+            width: 90%;
+            font-size: 1.3rem;
+            border-radius: 15px;
+        }
+
+        .form-dropdown select {
+            padding: 20px;
+            width: 95%;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            border-radius: 13px;
+        }
+
+        .parent-container button {
+            background-color: lightgreen;
+            padding: 15px;
+            color: aliceblue;
+            width: 25%;
+            font-size: 1.5rem;
+            border-radius: 13px;
+
+        }
+    </style>
+</head>
+
+<body>
+    <form class="parent-container" action="https://www.google.com">
+
+        <h2>Register</h2>
+
+        <div class="form-field">
+            <input type="text" placeholder="Enter name" name="firstname">
+        </div>
+        <div class="form-field">
+            <input type="text" placeholder="Enter Email" name="email">
+        </div>
+        <div class="form-field">
+            <input type="text" placeholder="Enter password" name="password">
+        </div>
+
+        <div class="form-dropdown">
+            <select name="city">
+                <option value="">Select Your City</option>
+                <option value="Vijayawada">Vijayawada</option>
+                <option value="Vizag">Vizag</option>
+                <option value="Hyderabad">Hyderabad</option>
+
+            </select>
+        </div>
+
+        <button>Submit</button>
+
+    </form>
+
+</body>
+
+</html>
